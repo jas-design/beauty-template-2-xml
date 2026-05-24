@@ -1,0 +1,6 @@
+{
+  "name": "Neermala Aesthetics & Beauty Clinic",
+  "description": "A luxury medical spa and esthetician clinic offering HydraFacials, skin rejuvenation, laser treatments, and botanical wellness therapies.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
